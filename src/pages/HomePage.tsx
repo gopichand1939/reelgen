@@ -71,55 +71,57 @@ export function HomePage() {
       />
 
       {/* 1. HERO SECTION */}
-      <section className="relative flex min-h-[78svh] items-center overflow-hidden bg-[#F5EFE6] sm:min-h-[86vh]">
+      <section className="relative flex min-h-[82svh] flex-col justify-between overflow-hidden bg-[#F5EFE6] sm:min-h-[86vh] sm:flex-row sm:items-center">
         <img
           src={HERO_CONTENT.heroImage}
           alt={HERO_CONTENT.heroImageAlt}
           className="absolute inset-0 h-full w-full object-cover object-center"
         />
-        {/* Soft light-green, warm-yellow & ivory gradient blur wash for text legibility */}
-        <div className="pointer-events-none absolute -left-24 top-10 h-80 w-80 rounded-full bg-[#DCE9D5]/45 blur-3xl" />
-        <div className="pointer-events-none absolute left-28 bottom-10 h-72 w-72 rounded-full bg-[#F7E9BD]/45 blur-3xl" />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#F4F7EF]/82 via-[#FAF3DD]/55 to-[#FAF7F2]/88 sm:bg-gradient-to-r sm:from-[#F4F7EF]/88 sm:via-[#FAF3DC]/45 sm:via-45% sm:to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#FAF7F2]/35 via-transparent to-transparent" />
+        {/* Soft light-green, warm-yellow & ivory gradient blur wash */}
+        <div className="pointer-events-none absolute -left-24 top-10 h-80 w-80 rounded-full bg-[#DCE9D5]/40 blur-3xl" />
+        <div className="pointer-events-none absolute left-28 bottom-10 h-72 w-72 rounded-full bg-[#F7E9BD]/40 blur-3xl" />
+        {/* Mobile: light top & bottom edge fades only so center couple stays crystal clear; Desktop: left-side fade */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[#F4F7EF]/90 via-transparent via-45% to-[#FAF7F2]/90 sm:bg-gradient-to-r sm:from-[#F4F7EF]/88 sm:via-[#FAF3DC]/45 sm:via-45% sm:to-transparent" />
+        <div className="absolute inset-0 hidden bg-gradient-to-t from-[#FAF7F2]/35 via-transparent to-transparent sm:block" />
 
-        <div className="relative mx-auto w-full max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:py-32">
+        <div className="relative mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between px-4 pb-6 pt-6 sm:block sm:flex-none sm:px-8 sm:py-24 lg:py-32">
           <div className="max-w-2xl animate-fade-up">
-            <span className="inline-flex items-center gap-2 rounded-full border border-[#B6935A]/45 bg-[#FAF7F2]/85 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#9A7944] backdrop-blur-sm">
-              <Sparkles className="h-3.5 w-3.5" />
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-[#B6935A]/45 bg-[#FAF7F2]/88 px-3 py-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-[#9A7944] backdrop-blur-sm sm:gap-2 sm:px-4 sm:py-1.5 sm:text-[11px] sm:tracking-[0.22em]">
+              <Sparkles className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
               {HERO_CONTENT.eyebrow}
             </span>
 
-            <h1 className="mt-6 font-serif text-4xl font-semibold leading-[1.08] tracking-tight text-[#23201D] sm:text-5xl lg:text-6xl">
+            <h1 className="mt-3 font-serif text-3xl font-semibold leading-[1.08] tracking-tight text-[#23201D] sm:mt-6 sm:text-5xl lg:text-6xl">
               {HERO_CONTENT.headline}
             </h1>
 
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-[#4A443E] sm:text-lg">
+            <p className="mt-2.5 max-w-xl text-xs leading-relaxed text-[#4A443E] sm:mt-6 sm:text-lg">
               {HERO_CONTENT.subheadline}
             </p>
+          </div>
 
-            <div className="mt-8 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
-              <Link
-                to="/portfolio"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#23201D] px-7 py-3.5 text-xs font-medium uppercase tracking-[0.15em] text-[#FAF7F2] transition-all hover:bg-[#3A342F] hover:shadow-md sm:w-auto"
-              >
-                Explore Our Work
-                <ArrowRight className="h-4 w-4" />
-              </Link>
-              <Link
-                to="/packages"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-[#23201D]/25 bg-[#FAF7F2]/90 px-7 py-3.5 text-xs font-medium uppercase tracking-[0.15em] text-[#23201D] backdrop-blur-sm transition-all hover:border-[#B6935A] hover:bg-[#FAF7F2] sm:w-auto"
-              >
-                View Packages
-              </Link>
-              <Link
-                to="/booking"
-                className="inline-flex w-full items-center justify-center gap-1.5 rounded-full border border-[#B6935A]/55 bg-[#EAE0D0]/90 px-7 py-3.5 text-xs font-medium uppercase tracking-[0.15em] text-[#23201D] backdrop-blur-sm transition-all hover:bg-[#DFD3C0] sm:w-auto"
-              >
-                Book Your Event
-                <ArrowUpRight className="h-4 w-4" />
-              </Link>
-            </div>
+          {/* On mobile: pushed to the bottom with small compact buttons so the banner couple stays unobstructed */}
+          <div className="mt-44 flex flex-wrap items-center gap-2 sm:mt-9 sm:gap-3.5">
+            <Link
+              to="/portfolio"
+              className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#23201D] px-4 py-2 text-[10px] font-medium uppercase tracking-[0.12em] text-[#FAF7F2] transition-all hover:bg-[#3A342F] hover:shadow-md sm:px-7 sm:py-3.5 sm:text-xs sm:tracking-[0.15em]"
+            >
+              Explore Our Work
+              <ArrowRight className="h-3 w-3 sm:h-4 sm:w-4" />
+            </Link>
+            <Link
+              to="/packages"
+              className="inline-flex items-center justify-center gap-1.5 rounded-full border border-[#23201D]/25 bg-[#FAF7F2]/92 px-4 py-2 text-[10px] font-medium uppercase tracking-[0.12em] text-[#23201D] backdrop-blur-sm transition-all hover:border-[#B6935A] hover:bg-[#FAF7F2] sm:px-7 sm:py-3.5 sm:text-xs sm:tracking-[0.15em]"
+            >
+              View Packages
+            </Link>
+            <Link
+              to="/booking"
+              className="inline-flex items-center justify-center gap-1 rounded-full border border-[#B6935A]/55 bg-[#EAE0D0]/92 px-4 py-2 text-[10px] font-medium uppercase tracking-[0.12em] text-[#23201D] backdrop-blur-sm transition-all hover:bg-[#DFD3C0] sm:gap-1.5 sm:px-7 sm:py-3.5 sm:text-xs sm:tracking-[0.15em]"
+            >
+              Book Your Event
+              <ArrowUpRight className="h-3 w-3 sm:h-4 sm:w-4" />
+            </Link>
           </div>
         </div>
       </section>
