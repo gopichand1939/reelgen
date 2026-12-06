@@ -28,10 +28,10 @@ export function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-40 transition-all duration-300 ${
+      className={`sticky top-0 z-40 transition-shadow duration-200 ${
         scrolled
-          ? 'bg-gradient-to-r from-[#F5F2FF]/95 via-[#FAFAFC]/95 to-[#EFEAFF]/95 backdrop-blur-md border-b border-[#DDD5F3]/70 shadow-[0_4px_24px_-12px_rgba(35,32,29,0.08)]'
-          : 'bg-gradient-to-r from-[#F5F2FF]/88 via-[#FAFAFC]/88 to-[#EFEAFF]/88 backdrop-blur-sm border-b border-[#DDD5F3]/40'
+          ? 'bg-[#FAFAFC]/98 sm:bg-gradient-to-r sm:from-[#F5F2FF]/95 sm:via-[#FAFAFC]/95 sm:to-[#EFEAFF]/95 sm:backdrop-blur-md border-b border-[#DDD5F3]/70 shadow-[0_4px_24px_-12px_rgba(35,32,29,0.08)]'
+          : 'bg-[#FAFAFC]/95 sm:bg-gradient-to-r sm:from-[#F5F2FF]/88 sm:via-[#FAFAFC]/88 sm:to-[#EFEAFF]/88 sm:backdrop-blur-sm border-b border-[#DDD5F3]/40'
       }`}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">

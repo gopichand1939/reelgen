@@ -34,8 +34,8 @@ export function HomePage() {
           alt={HERO_CONTENT.heroImageAlt}
           className="absolute inset-0 h-full w-full object-cover object-[72%_center] sm:object-center"
         />
-        <div className="pointer-events-none absolute -left-24 top-8 h-96 w-96 rounded-full bg-[#8B5CF6]/25 blur-3xl" />
-        <div className="pointer-events-none absolute left-32 bottom-6 h-80 w-80 rounded-full bg-[#A855F7]/20 blur-3xl" />
+        <div className="pointer-events-none absolute -left-24 top-8 hidden h-96 w-96 rounded-full bg-[#8B5CF6]/25 blur-3xl sm:block" />
+        <div className="pointer-events-none absolute left-32 bottom-6 hidden h-80 w-80 rounded-full bg-[#A855F7]/20 blur-3xl sm:block" />
         <div className="absolute inset-0 bg-gradient-to-b from-[#EDE9FE]/92 via-[#7C3AED]/10 via-50% to-[#F5F2FF]/92 sm:bg-gradient-to-r sm:from-[#EDE9FE]/95 sm:via-[#F3E8FF]/70 sm:via-45% sm:to-[#7C3AED]/10" />
 
         <div className="relative mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between px-4 pb-6 pt-6 sm:block sm:flex-none sm:px-8 sm:py-16">
@@ -108,11 +108,10 @@ export function HomePage() {
           {PACKAGES.map((pkg) => (
             <div
               key={pkg.id}
-              className={`relative flex flex-col justify-between rounded-2xl border p-6 ${
-                pkg.recommended
+              className={`relative flex flex-col justify-between rounded-2xl border p-6 ${pkg.recommended
                   ? 'border-[#8B5CF6] bg-[#FAFAFC] shadow-[0_14px_34px_-18px_rgba(109,40,217,0.22)]'
                   : 'border-[#DDD5F3] bg-[#FAFAFC]'
-              }`}
+                }`}
             >
               {pkg.recommended && (
                 <span className="absolute -top-3 left-6 rounded-full border border-[#8B5CF6]/50 bg-[#EBE5FA] px-3 py-0.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#181520]">
@@ -139,11 +138,10 @@ export function HomePage() {
                 to={`/booking?event=${encodeURIComponent('Wedding & Marriage (Full or Sub-Events)')}&package=${encodeURIComponent(
                   pkg.recommended ? `${pkg.name} (Recommended)` : pkg.name
                 )}`}
-                className={`mt-6 inline-flex w-full items-center justify-center gap-1.5 rounded-full px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] transition-colors ${
-                  pkg.recommended
+                className={`mt-6 inline-flex w-full items-center justify-center gap-1.5 rounded-full px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] transition-colors ${pkg.recommended
                     ? 'bg-[#6D28D9] text-white hover:bg-[#5B21B6]'
                     : 'border border-[#DDD5F3] bg-[#F5F2FF] text-[#181520] hover:border-[#8B5CF6]'
-                }`}
+                  }`}
               >
                 Enquire Now
                 <ArrowUpRight className="h-3.5 w-3.5" />
