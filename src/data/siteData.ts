@@ -403,7 +403,7 @@ export const PACKAGES: PackageItem[] = [
     id: 'standard',
     name: 'Standard Marriage Package',
     tagline: 'For simple marriage ceremonies and essential wedding reel coverage.',
-    pricePlaceholder: 'Starting at ₹____',
+    pricePlaceholder: 'Starting at ₹7,999',
     features: [
       'Marriage ceremony coverage',
       'Essential cinematic wedding reels',
@@ -417,7 +417,7 @@ export const PACKAGES: PackageItem[] = [
     id: 'medium',
     name: 'Medium Marriage Package',
     tagline: 'For couples wanting richer marriage coverage and creative storytelling.',
-    pricePlaceholder: 'Starting at ₹____',
+    pricePlaceholder: 'Starting at ₹14,999',
     recommended: true,
     features: [
       'Extended marriage event coverage',
@@ -433,7 +433,7 @@ export const PACKAGES: PackageItem[] = [
     id: 'premium',
     name: 'Premium Marriage Package',
     tagline: 'For couples wanting a complete luxury marriage production experience.',
-    pricePlaceholder: 'Starting at ₹____',
+    pricePlaceholder: 'Starting at ₹24,999',
     features: [
       'Comprehensive multi-event marriage coverage',
       'Multiple cinematic wedding reels',
