@@ -4,7 +4,7 @@ import { Folder, FolderOpen, ChevronDown, ArrowUpRight, Clock } from 'lucide-rea
 import { SERVICE_FOLDERS } from '../data/siteData';
 
 export function ServiceFolders() {
-  const [openFolderId, setOpenFolderId] = useState<string | null>('wedding-marriage');
+  const [openFolderId, setOpenFolderId] = useState<string | null>(null);
 
   const toggleFolder = (id: string) => {
     setOpenFolderId((prev) => (prev === id ? null : id));
