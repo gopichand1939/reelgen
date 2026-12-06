@@ -21,17 +21,17 @@ export function BookingPage() {
         description="Reserve your wedding, celebration, or brand reel production dates. Submit an enquiry or connect directly via WhatsApp."
       />
 
-      <section className="border-b border-[#DDD5F3]/70 bg-[#F5F2FF]/70 py-16 lg:py-24">
+      <section className="border-b border-[#DDD5F3]/70 bg-[#F5F2FF]/70 py-10 lg:py-14">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <SectionHeading
-            eyebrow="Booking & Enquiry"
-            title="Reserve Your Celebration Dates."
-            description="Share your event details below to check availability and receive a curated package recommendation, or connect instantly via WhatsApp."
+            eyebrow="Book Your Slot"
+            title="Reserve Your Shoot Date."
+            description="Submit your details below or message us directly on WhatsApp (+91 80962 11801)."
           />
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-24">
+      <section className="mx-auto max-w-7xl px-5 py-10 sm:px-8 lg:py-14">
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Booking Form */}
           <div className="rounded-3xl border border-[#DDD5F3] bg-[#F5F2FF]/60 p-6 sm:p-10 lg:col-span-8">

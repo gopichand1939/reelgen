@@ -15,17 +15,17 @@ export function PackagesPage() {
         description="Standard, Medium (Recommended), and Premium packages exclusively for Marriage & Wedding reel coverage, plus direct WhatsApp quotes for other shoots."
       />
 
-      <section className="border-b border-[#DDD5F3]/70 bg-[#F5F2FF]/70 py-16 lg:py-24">
+      <section className="border-b border-[#DDD5F3]/70 bg-[#F5F2FF]/70 py-10 lg:py-14">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <SectionHeading
-            eyebrow="Marriage &amp; Wedding Packages Only"
-            title="Exclusive Tiers for Marriage Celebrations."
-            description="Our Standard, Medium, and Premium packages are structured exclusively for Marriage &amp; Wedding coverage. For Car &amp; Bike Deliveries, Interiors, Restaurants, Birthdays, or Brand Reels, message us directly on WhatsApp."
+            eyebrow="Marriage Packages Only"
+            title="Marriage &amp; Wedding Tiers."
+            description="Standard, Medium &amp; Premium apply exclusively to Marriage coverage. Other shoots are quoted directly on WhatsApp."
           />
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-24">
+      <section className="mx-auto max-w-7xl px-5 py-10 sm:px-8 lg:py-14">
         <div className="grid gap-8 lg:grid-cols-3">
           {PACKAGES.map((pkg) => {
             const isSelected = selectedTier === pkg.id;

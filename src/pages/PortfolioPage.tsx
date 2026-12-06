@@ -56,12 +56,12 @@ export function PortfolioPage() {
         description="Browse our editorial gallery of wedding reels, haldi, mehendi, engagement, reception, birthday, and business promotional productions."
       />
 
-      <section className="border-b border-[#DDD5F3]/70 bg-[#F5F2FF]/70 py-16 lg:py-24">
+      <section className="border-b border-[#DDD5F3]/70 bg-[#F5F2FF]/70 py-10 lg:py-14">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <SectionHeading
-            eyebrow="Our Portfolio"
-            title="Curated Stories &amp; Cinematic Reels."
-            description="Filter by celebration or campaign type. Each item includes a video preview modal ready for Instagram or hosted video embeds, plus a full-screen editorial lightbox."
+            eyebrow="Portfolio"
+            title="Our Reels &amp; Shoots."
+            description="Filter by category and tap any reel to preview."
           />
 
           {/* Category Filter Pills */}

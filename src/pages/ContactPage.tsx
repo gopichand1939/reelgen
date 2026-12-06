@@ -47,17 +47,17 @@ export function ContactPage() {
         description="Get in touch with our creative reels studio via WhatsApp, Instagram, email, or our contact form."
       />
 
-      <section className="border-b border-[#DDD5F3]/70 bg-[#F5F2FF]/70 py-16 lg:py-24">
+      <section className="border-b border-[#DDD5F3]/70 bg-[#F5F2FF]/70 py-10 lg:py-14">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <SectionHeading
-            eyebrow="Contact Studio"
-            title="We&apos;d Love to Hear From You."
-            description="Reach out for availability, brand collaborations, custom event retainers, or general questions."
+            eyebrow="Contact"
+            title="Get in Touch."
+            description="Message us on WhatsApp (+91 80962 11801), DM @reel._zen, or drop a quick note below."
           />
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-24">
+      <section className="mx-auto max-w-7xl px-5 py-10 sm:px-8 lg:py-14">
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Contact Details */}
           <div className="space-y-6 lg:col-span-5">
