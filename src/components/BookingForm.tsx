@@ -19,10 +19,10 @@ interface FormState {
 }
 
 const PACKAGE_OPTIONS = [
-  'Standard Package',
-  'Medium Package (Recommended)',
-  'Premium Package',
-  'Customised Package',
+  'Standard Marriage Package (Marriage Only)',
+  'Medium Marriage Package (Recommended · Marriage Only)',
+  'Premium Marriage Package (Marriage Only)',
+  'Customised Package (Non-Marriage / Custom Shoot)',
 ];
 
 export function BookingForm({ initialEventType = '', initialPackage = '' }: BookingFormProps) {
@@ -33,7 +33,7 @@ export function BookingForm({ initialEventType = '', initialPackage = '' }: Book
     eventType: initialEventType || EVENT_TYPES[0],
     eventDate: '',
     eventLocation: '',
-    preferredPackage: initialPackage || 'Medium Package (Recommended)',
+    preferredPackage: initialPackage || 'Medium Marriage Package (Recommended · Marriage Only)',
     requirements: '',
   });
 

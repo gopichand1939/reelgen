@@ -11,16 +11,16 @@ export function PackagesPage() {
   return (
     <>
       <PageSEO
-        title={`Pricing & Packages | ${BRAND_CONFIG.name}`}
-        description="Explore our Standard, Medium (Recommended), and Premium event & wedding reel packages, plus bespoke customised production options."
+        title={`Marriage Packages | ${BRAND_CONFIG.name}`}
+        description="Standard, Medium (Recommended), and Premium packages exclusively for Marriage & Wedding reel coverage, plus direct WhatsApp quotes for other shoots."
       />
 
       <section className="border-b border-[#DFD3C0]/70 bg-[#F5EFE6]/70 py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <SectionHeading
-            eyebrow="Pricing & Packages"
-            title="Thoughtfully Structured Production Tiers."
-            description="Every package is designed to deliver cinema-grade colour, intentional storytelling, and social-ready formats. Select a tier to highlight or enquire directly."
+            eyebrow="Marriage &amp; Wedding Packages Only"
+            title="Exclusive Tiers for Marriage Celebrations."
+            description="Our Standard, Medium, and Premium packages are structured exclusively for Marriage &amp; Wedding coverage. For Car &amp; Bike Deliveries, Interiors, Restaurants, Birthdays, or Brand Reels, message us directly on WhatsApp."
           />
         </div>
       </section>
@@ -82,7 +82,7 @@ export function PackagesPage() {
                 </div>
 
                 <Link
-                  to={`/booking?package=${encodeURIComponent(
+                  to={`/booking?event=${encodeURIComponent('Wedding & Marriage (Full or Sub-Events)')}&package=${encodeURIComponent(
                     pkg.recommended ? `${pkg.name} (Recommended)` : pkg.name
                   )}`}
                   onClick={(e) => e.stopPropagation()}
@@ -100,34 +100,41 @@ export function PackagesPage() {
           })}
         </div>
 
-        {/* Customised Packages Section */}
+        {/* Other Categories & Customised Quote Section */}
         <div className="mt-16 rounded-3xl border border-[#DFD3C0] bg-[#F5EFE6] p-8 sm:p-12 lg:p-14">
           <div className="grid items-center gap-8 lg:grid-cols-12">
             <div className="lg:col-span-8">
               <div className="inline-flex items-center gap-2 rounded-full border border-[#DFD3C0] bg-[#FAF7F2] px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#9A7944]">
                 <SlidersHorizontal className="h-3.5 w-3.5" />
-                Bespoke Production
+                Car Delivery · Interiors · Restaurants · Birthdays
               </div>
               <h2 className="mt-4 font-serif text-3xl font-semibold text-[#23201D] sm:text-4xl">
-                Need a Customised Package?
+                Booking Non-Marriage Reels or a Custom Wedding?
               </h2>
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#4A443E] sm:text-base">
-                Hosting a 3-day destination wedding, combining Haldi, Mehendi, Sangeet, and
-                Reception coverage, or planning a monthly brand reel retainer? We tailor crew
-                size, turnaround speed, and deliverables to match your exact schedule.
+                Standard, Medium, and Premium tiers are reserved for Marriage coverage. For Car
+                &amp; Bike Deliveries, Interior Shoots, Restaurant Reels, Birthdays, or custom
+                multi-day wedding plans, message us directly on WhatsApp ({BRAND_CONFIG.whatsappDisplay}).
               </p>
             </div>
             <div className="flex flex-col gap-3 lg:col-span-4 lg:items-end">
-              <Link
-                to="/booking?package=Customised%20Package"
+              <a
+                href={`https://wa.me/${BRAND_CONFIG.whatsappNumber}?text=${encodeURIComponent(
+                  BRAND_CONFIG.whatsappDefaultMessage
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#23201D] px-7 py-4 text-xs font-medium uppercase tracking-[0.15em] text-[#FAF7F2] transition-colors hover:bg-[#3A342F] lg:w-auto"
               >
-                Build Custom Quote
+                WhatsApp for Quote
                 <ArrowUpRight className="h-4 w-4" />
+              </a>
+              <Link
+                to="/booking?package=Customised%20Package"
+                className="text-xs font-medium text-[#6E5D4F] underline decoration-[#B6935A] underline-offset-4 hover:text-[#23201D]"
+              >
+                Or submit the booking form
               </Link>
-              <span className="text-xs text-[#6E5D4F]">
-                Customised pricing available on request
-              </span>
             </div>
           </div>
         </div>

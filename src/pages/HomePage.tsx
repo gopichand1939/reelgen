@@ -347,13 +347,13 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 7. PACKAGE PREVIEWS */}
+      {/* 7. MARRIAGE PACKAGES PREVIEW */}
       <section className="border-y border-[#DFD3C0]/70 bg-gradient-to-br from-[#ECF2E6]/70 via-[#FAF7F2]/85 to-[#F8EED3]/75 py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <SectionHeading
-            eyebrow="Pricing & Packages"
-            title="Transparent Tiers for Every Celebration."
-            description="Choose a curated package or request a bespoke multi-day production quote tailored to your itinerary."
+            eyebrow="Marriage &amp; Wedding Packages Only"
+            title="Curated Tiers for Marriage Celebrations."
+            description="Standard, Medium, and Premium packages apply exclusively to Marriage &amp; Wedding coverage. For Car &amp; Bike Deliveries, Interiors, Restaurants, Birthdays, and Brand Reels, contact us directly on WhatsApp."
           />
 
           <div className="mt-12 grid gap-7 lg:grid-cols-3">
@@ -395,7 +395,7 @@ export function HomePage() {
                 </div>
 
                 <Link
-                  to={`/booking?package=${encodeURIComponent(
+                  to={`/booking?event=${encodeURIComponent('Wedding & Marriage (Full or Sub-Events)')}&package=${encodeURIComponent(
                     pkg.recommended ? `${pkg.name} (Recommended)` : pkg.name
                   )}`}
                   className={`mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 text-xs font-medium uppercase tracking-[0.15em] transition-colors ${
