@@ -108,10 +108,11 @@ export function HomePage() {
           {PACKAGES.map((pkg) => (
             <div
               key={pkg.id}
-              className={`relative flex flex-col justify-between rounded-2xl border p-6 ${pkg.recommended
+              className={`relative flex flex-col justify-between rounded-2xl border p-6 ${
+                pkg.recommended
                   ? 'border-[#8B5CF6] bg-[#FAFAFC] shadow-[0_14px_34px_-18px_rgba(109,40,217,0.22)]'
                   : 'border-[#DDD5F3] bg-[#FAFAFC]'
-                }`}
+              }`}
             >
               {pkg.recommended && (
                 <span className="absolute -top-3 left-6 rounded-full border border-[#8B5CF6]/50 bg-[#EBE5FA] px-3 py-0.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#181520]">
@@ -138,10 +139,11 @@ export function HomePage() {
                 to={`/booking?event=${encodeURIComponent('Wedding & Marriage (Full or Sub-Events)')}&package=${encodeURIComponent(
                   pkg.recommended ? `${pkg.name} (Recommended)` : pkg.name
                 )}`}
-                className={`mt-6 inline-flex w-full items-center justify-center gap-1.5 rounded-full px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] transition-colors ${pkg.recommended
+                className={`mt-6 inline-flex w-full items-center justify-center gap-1.5 rounded-full px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] transition-colors ${
+                  pkg.recommended
                     ? 'bg-[#6D28D9] text-white hover:bg-[#5B21B6]'
                     : 'border border-[#DDD5F3] bg-[#F5F2FF] text-[#181520] hover:border-[#8B5CF6]'
-                  }`}
+                }`}
               >
                 Enquire Now
                 <ArrowUpRight className="h-3.5 w-3.5" />
