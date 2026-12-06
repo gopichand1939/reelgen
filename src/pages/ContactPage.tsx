@@ -78,7 +78,7 @@ export function ContactPage() {
                 >
                   <MessageCircle className="mt-0.5 h-5 w-5 shrink-0 text-[#9A7944]" />
                   <div>
-                    <p className="text-sm font-semibold text-[#23201D]">WhatsApp Concierge</p>
+                    <p className="text-sm font-semibold text-[#23201D]">Call / WhatsApp Concierge</p>
                     <p className="text-xs text-[#6E5D4F]">{BRAND_CONFIG.whatsappDisplay}</p>
                   </div>
                 </a>

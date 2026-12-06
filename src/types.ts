@@ -1,12 +1,22 @@
 export type PortfolioCategory =
   | 'All'
   | 'Weddings'
-  | 'Haldi'
-  | 'Mehendi'
-  | 'Engagement'
-  | 'Receptions'
+  | 'Car & Bike Delivery'
+  | 'Interior Shoot'
+  | 'Restaurant'
   | 'Birthdays'
-  | 'Business Promotions';
+  | 'Events'
+  | 'Cinematic Reels';
+
+export interface ServiceFolder {
+  id: string;
+  title: string;
+  badge: string;
+  shortDescription: string;
+  image: string;
+  turnaround: string;
+  events: string[];
+}
 
 export interface ServiceItem {
   id: string;

@@ -2,6 +2,7 @@ import type {
   PackageItem,
   PortfolioCategory,
   PortfolioItem,
+  ServiceFolder,
   ServiceItem,
   TestimonialItem,
 } from '../types';
@@ -11,375 +12,389 @@ import type {
  * Edit these values in one place to update the entire website.
  */
 export const BRAND_CONFIG = {
-  // Editable brand name (update when final brand name is confirmed)
-  name: 'ReelZen Studio',
+  name: 'REELZEN',
   monogram: 'RZ',
-  tagline: 'Cinematic Reels & Event Storytelling',
+  logo: '/images/reelzen-logo.png',
+  tagline: 'Instant Reels • Cinematic Memories',
+  quote: "Reelzen doesn't capture video — we capture memories.",
+  gearHighlight: 'Shot on the latest iPhone & cinema-grade stabilisation',
   instagramHandle: '@reel._zen',
   instagramUrl: 'https://www.instagram.com/reel._zen/',
-  // Replace with your real WhatsApp number (country code + number, no '+' or spaces)
-  whatsappNumber: '919876543210',
-  whatsappDisplay: '+91 98765 43210 (Placeholder)',
+  whatsappNumber: '918096211801',
+  whatsappDisplay: '+91 80962 11801 | +91 78422 38065',
+  phones: ['8096211801', '7842238065'],
   whatsappDefaultMessage:
-    'Hello! I would love to enquire about booking cinematic reels coverage for an upcoming event.',
-  // Replace with your real business email & studio address
+    'Hello ReelZen! I would love to book a slot for instant cinematic reels.',
   email: 'hello@reelzenstudio.com',
   location: 'Visakhapatnam — Available Worldwide',
-  hours: 'Mon – Sat · 10:00 AM – 7:00 PM IST',
+  hours: 'Mon – Sun · 9:00 AM – 9:00 PM IST',
 };
 
 export const HERO_CONTENT = {
-  eyebrow: 'Cinematic Short-Form & Event Production',
+  eyebrow: 'Instant Reels • Shot on Latest iPhone',
   headline: 'Every Moment Deserves Its Own Story.',
   subheadline:
-    'We turn your celebrations, special moments and brand stories into cinematic reels worth remembering.',
-  heroImage: '/images/hero-wedding.jpg',
-  heroImageAlt: 'Sunlit luxury wedding celebration captured in warm ivory and champagne tones',
+    'From weddings and birthdays to car & bike deliveries, interiors, and restaurants — we craft instant cinematic reels worth remembering.',
+  heroImage: '/images/hero-reelzen.jpg',
+  heroImageAlt: 'Filmmaker capturing instant cinematic reels on the latest iPhone gimbal rig in golden hour light',
 };
+
+/**
+ * Folder-style Service Categories:
+ * Clicking any folder (such as Marriage / Wedding) expands its events as bullet points.
+ */
+export const SERVICE_FOLDERS: ServiceFolder[] = [
+  {
+    id: 'wedding-marriage',
+    title: 'Wedding & Marriage',
+    badge: '6 Events Inside',
+    shortDescription:
+      'Tap to open the Marriage folder and explore all ceremony reels from Haldi to Reception.',
+    image: '/images/hero-wedding.jpg',
+    turnaround: 'Instant / 24–48h delivery',
+    events: [
+      'Wedding Cinematic Reels',
+      'Pre-Wedding Reels',
+      'Haldi Ceremony Reels',
+      'Mehendi Ceremony Reels',
+      'Sangeet & Reception Reels',
+      'Engagement Reels',
+    ],
+  },
+  {
+    id: 'car-bike-delivery',
+    title: 'Car & Bike Delivery',
+    badge: '4 Highlights',
+    shortDescription:
+      'Showroom unveils, key handovers, exhaust notes, and rolling shots delivered same-day.',
+    image: '/images/car-delivery.jpg',
+    turnaround: 'Same-day instant reel',
+    events: [
+      'Showroom Silk Cover Reveal',
+      'Key Handover & Family Reactions',
+      'Exhaust Sound & Rolling Motion Cuts',
+      'Instant Instagram-Ready Delivery',
+    ],
+  },
+  {
+    id: 'interior-shoot',
+    title: 'Interior Shoot',
+    badge: '4 Highlights',
+    shortDescription:
+      'Architectural walkthroughs for luxury homes, villas, offices, and interior designers.',
+    image: '/images/interior-shoot.jpg',
+    turnaround: '2–4 business days',
+    events: [
+      'Smooth Room-to-Room Walkthroughs',
+      'Lighting, Texture & Decor Details',
+      'Before & After Transformation Reels',
+      'Architect & Designer Brand Cuts',
+    ],
+  },
+  {
+    id: 'restaurant-hospitality',
+    title: 'Restaurant & Cafe',
+    badge: '4 Highlights',
+    shortDescription:
+      'Appetising pour shots, chef plating, ambience reels, and launch night coverage.',
+    image: '/images/restaurant-reel.jpg',
+    turnaround: '24–72 hours',
+    events: [
+      'Signature Dish & Beverage Close-Ups',
+      'Ambience & Table Experience Reels',
+      'Chef Story & Kitchen Behind-the-Scenes',
+      'Grand Opening & Food Blogger Edits',
+    ],
+  },
+  {
+    id: 'birthday-celebrations',
+    title: 'Birthday Celebrations',
+    badge: '4 Highlights',
+    shortDescription:
+      'Milestone birthdays, surprise parties, decor details, and candid cake-cutting joy.',
+    image: '/images/birthday-party.jpg',
+    turnaround: '24–48 hours',
+    events: [
+      'Milestone & Theme Party Coverage',
+      'Decor, Entry & Cake-Cutting Highlights',
+      'Candid Friends & Family Moments',
+      'Trend-Synced Instant Birthday Reels',
+    ],
+  },
+  {
+    id: 'events-corporate',
+    title: 'Events & Functions',
+    badge: '4 Highlights',
+    shortDescription:
+      'Family gatherings, housewarmings, corporate launches, and live stage events.',
+    image: '/images/sangeet.jpg',
+    turnaround: '24–48 hours',
+    events: [
+      'Housewarmings & Family Functions',
+      'Corporate Events & Pop-Up Launches',
+      'Stage Performances & Crowd Energy',
+      'Full Event Highlight Summaries',
+    ],
+  },
+  {
+    id: 'cinematic-reels',
+    title: 'Cinematic & Brand Reels',
+    badge: '4 Highlights',
+    shortDescription:
+      'High-retention Instagram marketing, product showcases, and personal brand reels.',
+    image: '/images/brand-reel.jpg',
+    turnaround: '2–5 business days',
+    events: [
+      'Shot on Latest iPhone Pro Cinema',
+      'Instagram Marketing & Growth Reels',
+      'Product & Jewellery Macro Videos',
+      'Custom Scripting & Colour Grading',
+    ],
+  },
+];
 
 export const SERVICES: ServiceItem[] = [
   {
     id: 'wedding-cinematic-reels',
-    title: 'Wedding Cinematic Reels',
+    title: 'Wedding & Marriage Folder',
     shortDescription:
-      'Editorial, story-driven wedding reels that preserve the emotion, rituals, and grandeur of your big day.',
+      'Complete marriage coverage grouped cleanly: Pre-Wedding, Haldi, Mehendi, Engagement, Sangeet & Reception.',
     fullDescription:
-      'Crafted with cinema-grade colour grading, natural audio weaving, and intentional pacing so every glance, vow, and celebration feels like a timeless short film.',
+      'Instead of overwhelming you with separate bookings, our Wedding & Marriage folder brings all ceremony reels together with instant 24–48h sneak-peeks.',
     deliverables: [
-      'Full-day or multi-day reel coverage',
-      '24–48 hour sneak-peek edit option',
-      'Custom sound design & licensed music sync',
-      'Vertical 9:16 Instagram-ready masters',
+      'Wedding Cinematic Reels',
+      'Pre-Wedding & Engagement Reels',
+      'Haldi & Mehendi Ceremony Reels',
+      'Sangeet & Reception Reels',
     ],
-    turnaround: '5–7 business days',
+    turnaround: '24–48 hours',
     category: 'Weddings',
     image: '/images/hero-wedding.jpg',
     featured: true,
   },
   {
-    id: 'pre-wedding-reels',
-    title: 'Pre-Wedding Reels',
+    id: 'car-bike-delivery-reels',
+    title: 'Car & Bike Delivery Reels',
     shortDescription:
-      'Intimate, editorial short films set in breathtaking destinations, heritage palaces, or meaningful spaces.',
+      'Turn your dream vehicle delivery into an unforgettable showroom reveal reel delivered the same day.',
     fullDescription:
-      'We direct relaxed, unscripted movement and natural chemistry, delivering romantic vertical reels tailored for save-the-dates and wedding countdowns.',
+      'We capture the cover pull, key handover, family smiles, crisp exhaust audio, and smooth rolling shots on the latest iPhone.',
     deliverables: [
-      'Creative direction & location moodboarding',
-      '2–3 cinematic vertical reels',
-      'Editorial film-inspired colour grade',
-      'Clean & text-overlay versions',
+      'Showroom unveil & reaction shots',
+      'Crisp engine & exhaust audio sync',
+      'Smooth gimbal rolling transitions',
+      'Same-day Instagram-ready export',
     ],
-    turnaround: '4–6 business days',
-    category: 'Pre-Wedding',
-    image: '/images/prewedding.jpg',
+    turnaround: 'Same day',
+    category: 'Automobiles',
+    image: '/images/car-delivery.jpg',
     featured: true,
   },
   {
-    id: 'haldi-ceremony-reels',
-    title: 'Haldi Ceremony Reels',
+    id: 'interior-shoot-reels',
+    title: 'Interior Shoot Reels',
     shortDescription:
-      'Sun-drenched, joyful coverage of marigold petals, laughter, and vibrant family rituals.',
+      'Editorial walkthroughs for residential homes, villas, studios, and commercial spaces.',
     fullDescription:
-      'High-energy yet refined storytelling that balances candid family moments with rhythmic transitions and warm golden-hour colour tones.',
+      'Designed for architects, interior designers, and homeowners to showcase spatial flow, natural light, and bespoke finishes.',
     deliverables: [
-      'Candid ritual & family reaction coverage',
-      'Beat-synced celebratory reel',
-      'Slow-motion petal & floral sequences',
-      'Same-week social delivery',
+      'Stabilised room-by-room walkthrough',
+      'Macro decor & texture highlights',
+      'Balanced natural colour grading',
+      '9:16 Reels + 4:5 Feed formats',
     ],
-    turnaround: '3–5 business days',
-    category: 'Haldi',
-    image: '/images/haldi.jpg',
+    turnaround: '2–4 business days',
+    category: 'Interiors',
+    image: '/images/interior-shoot.jpg',
     featured: true,
   },
   {
-    id: 'mehendi-ceremony-reels',
-    title: 'Mehendi Ceremony Reels',
+    id: 'restaurant-reels',
+    title: 'Restaurant & Cafe Reels',
     shortDescription:
-      'Artistic detail shots, intimate conversations, and vibrant afternoon celebrations framed with elegance.',
+      'Mouth-watering food transitions, drink pours, and warm dining ambience built for Instagram reach.',
     fullDescription:
-      'From intricate henna artistry and heirloom jewellery to effortless dance sequences, we craft reels that feel warm, tactile, and magazine-worthy.',
+      'We help cafes, fine-dining spaces, and cloud kitchens stand out with crisp close-ups, lighting control, and trend-ready pacing.',
     deliverables: [
-      'Macro detail & outfit transitions',
-      'Curated acoustic or folk-fusion edit',
-      'Warm pastel & ivory colour palette',
-      'Vertical & story-cut deliverables',
+      'Dish plating & beverage pour shots',
+      'Dining ambience & vibe storytelling',
+      'Hook-driven vertical edits',
+      'Cover frames for grid aesthetic',
     ],
-    turnaround: '3–5 business days',
-    category: 'Mehendi',
-    image: '/images/mehendi.jpg',
-  },
-  {
-    id: 'sangeet-reception-reels',
-    title: 'Sangeet & Reception Reels',
-    shortDescription:
-      'Dynamic choreography, champagne toasts, and warm evening ambience captured with crisp low-light clarity.',
-    fullDescription:
-      'We blend multi-angle movement, crowd energy, and stage performances into high-impact reels without losing the warmth and sophistication of the evening.',
-    deliverables: [
-      'Performance & couple entry highlights',
-      'Stabilised low-light cinema capture',
-      'Dynamic rhythmic transitions',
-      'Audio-synced crowd & toast moments',
-    ],
-    turnaround: '4–6 business days',
-    category: 'Receptions',
-    image: '/images/sangeet.jpg',
+    turnaround: '24–72 hours',
+    category: 'Hospitality',
+    image: '/images/restaurant-reel.jpg',
     featured: true,
-  },
-  {
-    id: 'engagement-reels',
-    title: 'Engagement Reels',
-    shortDescription:
-      'Refined storytelling for ring exchanges, intimate proposals, and milestone announcement evenings.',
-    fullDescription:
-      'Designed to announce your next chapter with poise—combining editorial portraits, family embraces, and subtle motion storytelling.',
-    deliverables: [
-      'Ring exchange & portrait reel',
-      'Announcement-ready 9:16 edit',
-      'Balanced skin tones & warm grade',
-      'Priority 48-hour delivery option',
-    ],
-    turnaround: '3–4 business days',
-    category: 'Engagement',
-    image: '/images/prewedding.jpg',
   },
   {
     id: 'birthday-celebration-reels',
     title: 'Birthday Celebration Reels',
     shortDescription:
-      'Chic, memorable coverage for milestone birthdays, intimate dinners, and curated private soirées.',
+      'Chic, memorable coverage for milestone birthdays, surprise parties, and intimate dinners.',
     fullDescription:
-      'Whether it is a 1st birthday, 30th garden dinner, or 50th celebration, we capture genuine joy and styling details in an elevated editorial format.',
+      'From 1st birthdays to 30th and 50th soirées, we capture genuine joy, decor styling, and candid toasts.',
     deliverables: [
       'Decor, guests & cake-cutting highlights',
       'Trend-aware yet timeless pacing',
       '1–2 curated Instagram reels',
-      'Shareable high-bitrate exports',
+      'Fast post-party delivery',
     ],
-    turnaround: '3–4 business days',
+    turnaround: '24–48 hours',
     category: 'Birthdays',
-    image: '/images/celebration.jpg',
-  },
-  {
-    id: 'family-function-reels',
-    title: 'Family Function Reels',
-    shortDescription:
-      'Heartfelt short films for anniversaries, housewarmings, naming ceremonies, and multi-generational gatherings.',
-    fullDescription:
-      'Thoughtful, unobtrusive filming that honours family traditions and preserves candid moments across generations.',
-    deliverables: [
-      'Discreet, respectful event coverage',
-      'Story-first family highlight reel',
-      'Natural dialogue & music blending',
-      'Easy family WhatsApp & Instagram formats',
-    ],
-    turnaround: '4–5 business days',
-    category: 'Family',
-    image: '/images/celebration.jpg',
-  },
-  {
-    id: 'business-promotional-reels',
-    title: 'Business Promotional Reels',
-    shortDescription:
-      'Elevated brand films and founder stories designed to position your business as an industry leader.',
-    fullDescription:
-      'From boutique hotels and bridal couture houses to architectural studios, we translate your brand ethos into high-retention visual storytelling.',
-    deliverables: [
-      'Concept scripting & shot list',
-      'Brand-aligned colour & typography',
-      'Hook-driven 15–45s vertical edits',
-      'Commercial usage rights',
-    ],
-    turnaround: '5–7 business days',
-    category: 'Business',
-    image: '/images/brand-reel.jpg',
+    image: '/images/birthday-party.jpg',
     featured: true,
   },
   {
-    id: 'instagram-marketing-reels',
-    title: 'Instagram Marketing Reels',
-    shortDescription:
-      'Scroll-stopping, algorithm-smart short-form series built to grow organic reach and qualified enquiries.',
-    fullDescription:
-      'Combining creative direction, pacing psychology, and aesthetic polish so your Instagram feed looks cohesive while driving measurable engagement.',
-    deliverables: [
-      'Batch production & content calendar fit',
-      'Trend adaptation tailored to your niche',
-      'Custom cover frames for grid harmony',
-      'Multiple hook variations',
-    ],
-    turnaround: '3–5 business days',
-    category: 'Business',
-    image: '/images/studio-bts.jpg',
-  },
-  {
-    id: 'product-promotional-videos',
-    title: 'Product Promotional Videos',
-    shortDescription:
-      'Tactile, sunlit product reels showcasing craftsmanship, texture, and luxury appeal in motion.',
-    fullDescription:
-      'Ideal for jewellery, skincare, fashion, and lifestyle labels seeking crisp macro visuals and effortless motion transitions.',
-    deliverables: [
-      'Styled tabletop & lifestyle setups',
-      'Smooth macro & match-cut transitions',
-      '9:16 Reels + 4:5 Feed formats',
-      'Clean product-focused colour grade',
-    ],
-    turnaround: '4–6 business days',
-    category: 'Business',
-    image: '/images/brand-reel.jpg',
-  },
-  {
     id: 'event-highlight-videos',
-    title: 'Event Highlight Videos',
+    title: 'Events & Corporate Highlights',
     shortDescription:
-      'Comprehensive narrative recaps for galas, pop-ups, corporate retreats, and luxury brand launches.',
+      'Dynamic narrative recaps for family functions, launches, pop-ups, and corporate gatherings.',
     fullDescription:
-      'A cohesive visual summary that captures the atmosphere, guest experience, and keynote moments—ready for press, LinkedIn, and Instagram.',
+      'A cohesive visual summary capturing atmosphere, guest energy, and keynote moments—ready for Instagram and LinkedIn.',
     deliverables: [
-      'Full event atmosphere & speaker coverage',
+      'Full event atmosphere coverage',
       '60–90s signature highlight edit',
       'Vertical & widescreen aspect ratios',
-      'Fast post-event turnaround',
+      'Priority turnaround',
     ],
-    turnaround: '4–6 business days',
+    turnaround: '2–4 business days',
     category: 'Events',
     image: '/images/sangeet.jpg',
+    featured: true,
   },
 ];
 
 export const PORTFOLIO_CATEGORIES: PortfolioCategory[] = [
   'All',
   'Weddings',
-  'Haldi',
-  'Mehendi',
-  'Engagement',
-  'Receptions',
+  'Car & Bike Delivery',
+  'Interior Shoot',
+  'Restaurant',
   'Birthdays',
-  'Business Promotions',
+  'Events',
+  'Cinematic Reels',
 ];
 
 export const PORTFOLIO_ITEMS: PortfolioItem[] = [
   {
+    id: 'luxury-car-delivery-vizag',
+    title: 'Dream Drive — Showroom Delivery Reveal',
+    category: 'Car & Bike Delivery',
+    shortDescription:
+      'Silk cover reveal, key handover, family smiles, and crisp rolling shots delivered within hours.',
+    location: 'Visakhapatnam',
+    duration: '0:28',
+    aspectRatio: 'portrait',
+    thumbnail: '/images/car-delivery.jpg',
+    videoPlaceholderNote:
+      'Video placeholder — replace with your hosted MP4 or Instagram Reel embed URL.',
+    instagramUrl: 'https://www.instagram.com/reel._zen/',
+    credits: 'Shot on Latest iPhone · ReelZen',
+  },
+  {
     id: 'ananya-kabir-udaipur',
-    title: 'Ananya & Kabir — Courtyard Vows',
+    title: 'Wedding Folder — Ceremony & Vows',
     category: 'Weddings',
     shortDescription:
-      'A sunlit heritage palace wedding woven with vows, floral arches, and quiet stolen glances.',
-    location: 'Udaipur, Rajasthan',
+      'Sunlit vows, Haldi petals, Mehendi details, and Sangeet nights woven into timeless wedding reels.',
+    location: 'Visakhapatnam & Destination',
     duration: '0:48',
     aspectRatio: 'portrait',
     thumbnail: '/images/hero-wedding.jpg',
     videoPlaceholderNote:
       'Video placeholder — replace with your hosted MP4 or Instagram Reel embed URL.',
     instagramUrl: 'https://www.instagram.com/reel._zen/',
-    credits: 'Shot & Graded by ReelZen Studio',
+    credits: 'Shot & Graded by ReelZen',
   },
   {
-    id: 'sunlit-marigold-haldi',
-    title: 'Sunlit Marigolds — The Haldi Morning',
-    category: 'Haldi',
+    id: 'coastal-villa-interior',
+    title: 'Warm Travertine — Villa Interior Walkthrough',
+    category: 'Interior Shoot',
     shortDescription:
-      'Floating jasmine petals, brass vessels, and unscripted family laughter under golden morning light.',
-    location: 'Jaipur, Rajasthan',
-    duration: '0:34',
+      'Fluid room-to-room transitions highlighting sunlit limestone, custom woodwork, and soft linen.',
+    location: 'Visakhapatnam',
+    duration: '0:36',
     aspectRatio: 'portrait',
-    thumbnail: '/images/haldi.jpg',
+    thumbnail: '/images/interior-shoot.jpg',
     videoPlaceholderNote:
       'Video placeholder — replace with your hosted MP4 or Instagram Reel embed URL.',
     instagramUrl: 'https://www.instagram.com/reel._zen/',
-    credits: 'Shot & Edited by ReelZen Studio',
+    credits: 'Interior Cinema · ReelZen',
   },
   {
-    id: 'atelier-henna-afternoon',
-    title: 'Heirloom Henna — Mehendi Soirée',
-    category: 'Mehendi',
+    id: 'artisan-bistro-restaurant',
+    title: 'Table & Pour — Restaurant Launch Reel',
+    category: 'Restaurant',
     shortDescription:
-      'Intricate bridal mehendi, champagne bangles, and acoustic folk melodies in a garden pavilion.',
-    location: 'Alibaug, Maharashtra',
-    duration: '0:39',
+      'Artisan plating, espresso pours, and warm evening ambience crafted for high organic reach.',
+    location: 'Visakhapatnam',
+    duration: '0:26',
     aspectRatio: 'portrait',
-    thumbnail: '/images/mehendi.jpg',
+    thumbnail: '/images/restaurant-reel.jpg',
     videoPlaceholderNote:
       'Video placeholder — replace with your hosted MP4 or Instagram Reel embed URL.',
     instagramUrl: 'https://www.instagram.com/reel._zen/',
-    credits: 'Shot & Graded by ReelZen Studio',
+    credits: 'Hospitality Reel · ReelZen',
   },
   {
-    id: 'sandstone-terrace-engagement',
-    title: 'Rhea & Dev — Sandstone Terrace',
-    category: 'Engagement',
+    id: 'linen-taper-birthday-soiree',
+    title: 'Thirty in Ivory — Birthday Soirée',
+    category: 'Birthdays',
     shortDescription:
-      'An intimate ring exchange and editorial sunset portrait series overlooking the Aravalli hills.',
-    location: 'Jodhpur, Rajasthan',
-    duration: '0:42',
+      'Candlelit tables, surprise entrances, and candid toasts celebrating a milestone birthday.',
+    location: 'Visakhapatnam',
+    duration: '0:31',
     aspectRatio: 'portrait',
-    thumbnail: '/images/prewedding.jpg',
+    thumbnail: '/images/birthday-party.jpg',
     videoPlaceholderNote:
       'Video placeholder — replace with your hosted MP4 or Instagram Reel embed URL.',
     instagramUrl: 'https://www.instagram.com/reel._zen/',
-    credits: 'Directed by ReelZen Studio',
+    credits: 'Instant Birthday Reel',
   },
   {
-    id: 'champagne-chandeliers-reception',
-    title: 'Under Warm Chandeliers — Sangeet Night',
-    category: 'Receptions',
+    id: 'champagne-chandeliers-event',
+    title: 'Gala Evening — Event Highlight Film',
+    category: 'Events',
     shortDescription:
-      'First dance choreography, champagne towers, and effortless transitions bathed in warm amber light.',
-    location: 'Mumbai, Maharashtra',
+      'Stage energy, guest interactions, and warm amber lighting captured with seamless pacing.',
+    location: 'Visakhapatnam',
     duration: '0:52',
     aspectRatio: 'portrait',
     thumbnail: '/images/sangeet.jpg',
     videoPlaceholderNote:
       'Video placeholder — replace with your hosted MP4 or Instagram Reel embed URL.',
     instagramUrl: 'https://www.instagram.com/reel._zen/',
-    credits: 'Multi-Cam Reel Production',
+    credits: 'Event Highlight Production',
   },
   {
-    id: 'linen-taper-birthday-soiree',
-    title: 'Thirty in Ivory — Garden Milestone Dinner',
-    category: 'Birthdays',
+    id: 'sunlit-marigold-haldi',
+    title: 'Golden Hour — Haldi & Celebrations',
+    category: 'Weddings',
     shortDescription:
-      'Long linen tables, handwritten menus, and candid toasts celebrating a milestone 30th birthday.',
-    location: 'Goa',
-    duration: '0:31',
+      'Marigold petals and joyful candid moments captured in bright, natural light.',
+    location: 'Visakhapatnam',
+    duration: '0:34',
     aspectRatio: 'portrait',
-    thumbnail: '/images/celebration.jpg',
+    thumbnail: '/images/haldi.jpg',
     videoPlaceholderNote:
       'Video placeholder — replace with your hosted MP4 or Instagram Reel embed URL.',
     instagramUrl: 'https://www.instagram.com/reel._zen/',
-    credits: 'Lifestyle Event Reel',
+    credits: 'Shot & Edited by ReelZen',
   },
   {
-    id: 'travertine-atelier-campaign',
-    title: 'Maison Lumière — Product Launch Reel',
-    category: 'Business Promotions',
+    id: 'brand-cinematic-reel',
+    title: 'Brand Story — Cinematic Product Reel',
+    category: 'Cinematic Reels',
     shortDescription:
-      'Tactile skincare and fine jewellery textures filmed in natural shadow play for a seasonal campaign.',
+      'Tactile macro textures and smooth match-cuts shot on the latest iPhone Pro setup.',
     location: 'Studio Production',
     duration: '0:28',
-    aspectRatio: 'portrait',
-    thumbnail: '/images/brand-reel.jpg',
-    videoPlaceholderNote:
-      'Video placeholder — replace with your hosted MP4 or Instagram Reel embed URL.',
-    instagramUrl: 'https://www.instagram.com/reel._zen/',
-    credits: 'Commercial Creative Direction',
-  },
-  {
-    id: 'behind-the-lens-heritage',
-    title: 'Heritage Couture — Brand Film & BTS',
-    category: 'Business Promotions',
-    shortDescription:
-      'A behind-the-scenes look at crafting luxury bridal campaigns with natural light and fluid motion.',
-    location: 'New Delhi',
-    duration: '0:45',
     aspectRatio: 'landscape',
-    thumbnail: '/images/studio-bts.jpg',
+    thumbnail: '/images/prewedding.jpg',
     videoPlaceholderNote:
       'Video placeholder — replace with your hosted MP4 or Instagram Reel embed URL.',
     instagramUrl: 'https://www.instagram.com/reel._zen/',
-    credits: 'Brand Story Production',
+    credits: 'Cinematic Reel Production',
   },
 ];
 
@@ -387,10 +402,10 @@ export const PACKAGES: PackageItem[] = [
   {
     id: 'standard',
     name: 'Standard Package',
-    tagline: 'For simple celebrations and essential reel coverage.',
+    tagline: 'For simple celebrations, car/bike deliveries & essential instant reels.',
     pricePlaceholder: 'Starting at ₹____',
     features: [
-      'Event coverage',
+      'Event or delivery coverage',
       'Essential cinematic reels',
       'Professional editing',
       'Music synchronization',
@@ -411,7 +426,7 @@ export const PACKAGES: PackageItem[] = [
       'Professional colour grading',
       'Trend-based editing',
       'Multiple video formats',
-      'Priority editing',
+      'Priority instant editing',
     ],
   },
   {
@@ -436,27 +451,27 @@ export const PACKAGES: PackageItem[] = [
 export const WHY_CHOOSE_US = [
   {
     number: '01',
-    title: 'Editorial Storytelling First',
+    title: 'Shot on the Latest iPhone',
     description:
-      'We never rely on repetitive templates. Every celebration or brand campaign is directed with a distinct narrative arc.',
+      'Agile, unobtrusive cinema-grade iPhone capture that delivers crisp 4K HDR reels with instant turnaround.',
   },
   {
     number: '02',
-    title: 'Cinema-Grade Colour & Sound',
+    title: 'Beyond Just Weddings',
     description:
-      'Warm skin tones, balanced highlights, and bespoke audio mixing that make your reels look and sound like luxury cinema.',
+      'From car & bike deliveries and interior walkthroughs to restaurants, birthdays, and brand launches.',
   },
   {
     number: '03',
-    title: 'Built for Modern Social Platforms',
+    title: 'Instant Reels, Zero Compromise',
     description:
-      'Framing, pacing, and hook structure tailored specifically for Instagram Reels without sacrificing timeless elegance.',
+      'Fast same-day or 24–48 hour delivery with intentional pacing, music sync, and warm editorial colour.',
   },
   {
     number: '04',
-    title: 'Discreet, Reliable Presence',
+    title: 'Memories Over Mere Video',
     description:
-      'We blend seamlessly into intimate family ceremonies and high-profile events while delivering punctually every time.',
+      'Reelzen doesn’t capture video — we capture memories crafted for modern social storytelling.',
   },
 ];
 
@@ -464,40 +479,36 @@ export const TESTIMONIALS: TestimonialItem[] = [
   {
     id: 't1',
     quote:
-      'Every single reel felt like a short film from an international magazine. They captured quiet moments with our grandparents that we will treasure forever.',
-    clientName: 'Meera & Siddharth',
-    eventType: '3-Day Destination Wedding',
-    location: 'Udaipur',
+      'They covered our new car delivery in Vizag and sent the reel the very same evening. The transitions and exhaust audio gave us goosebumps.',
+    clientName: 'Karthik Reddy',
+    eventType: 'Car Delivery Reel',
+    location: 'Visakhapatnam',
   },
   {
     id: 't2',
     quote:
-      'Our Haldi and Sangeet reels were ready before we even unpacked from the wedding. The colour grading and music transitions were effortlessly classy.',
-    clientName: 'Aarohi Kapoor',
-    eventType: 'Haldi & Sangeet Coverage',
-    location: 'Mumbai',
+      'Every single wedding reel—from Haldi to Reception—felt like a short film. Our guests could not stop sharing them on Instagram.',
+    clientName: 'Meera & Siddharth',
+    eventType: 'Wedding Folder Coverage',
+    location: 'Visakhapatnam',
   },
   {
     id: 't3',
     quote:
-      'Partnering with the studio for our bridal couture launch elevated our entire Instagram presence. Enquiries doubled within the first two weeks.',
-    clientName: 'Nandini Verma, Atelier N',
-    eventType: 'Brand & Product Reels',
-    location: 'New Delhi',
+      'ReelZen shot our restaurant launch and interior walkthroughs. Our Instagram engagement and weekend table bookings jumped immediately.',
+    clientName: 'Nandini Verma, Bistro N',
+    eventType: 'Restaurant & Interior Reels',
+    location: 'Visakhapatnam',
   },
 ];
 
 export const EVENT_TYPES = [
-  'Wedding Cinematic Reels',
-  'Pre-Wedding Reels',
-  'Haldi Ceremony',
-  'Mehendi Ceremony',
-  'Sangeet & Reception',
-  'Engagement',
+  'Wedding & Marriage (Full or Sub-Events)',
+  'Car & Bike Delivery',
+  'Interior Shoot',
+  'Restaurant & Cafe Reel',
   'Birthday Celebration',
-  'Family Function',
-  'Business / Brand Promotion',
-  'Product Promotional Video',
-  'Event Highlight Video',
-  'Custom Multi-Event Coverage',
+  'Event & Function Highlight',
+  'Cinematic / Brand Promotional Reel',
+  'Custom Shoot / Retainer',
 ];

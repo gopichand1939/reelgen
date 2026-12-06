@@ -14,17 +14,16 @@ export function Footer() {
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand Column */}
           <div className="lg:col-span-1">
-            <Link to="/" className="inline-flex items-center gap-3">
-              <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#B6935A]/60 bg-[#FAF7F2] font-serif text-base font-semibold text-[#23201D]">
-                {BRAND_CONFIG.monogram}
-              </span>
-              <span className="font-serif text-2xl font-semibold tracking-wide">
-                {BRAND_CONFIG.name}
-              </span>
+            <Link to="/" className="inline-flex items-center">
+              <img
+                src={BRAND_CONFIG.logo}
+                alt={`${BRAND_CONFIG.name} Logo`}
+                className="h-14 w-auto object-contain sm:h-16"
+              />
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-[#4A443E]">
-              A creative reels production agency crafting cinematic wedding stories, milestone
-              celebrations, and modern brand films.
+              {BRAND_CONFIG.quote} Shot on the latest iPhone for weddings, car &amp; bike
+              deliveries, interiors, restaurants, and modern brands.
             </p>
             <div className="mt-6 flex items-center gap-3">
               <a
@@ -77,27 +76,27 @@ export function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm text-[#4A443E]">
               <li>
                 <Link to="/services" className="transition-colors hover:text-[#9A7944]">
-                  Wedding &amp; Pre-Wedding Reels
+                  Wedding &amp; Marriage Folder
                 </Link>
               </li>
               <li>
                 <Link to="/services" className="transition-colors hover:text-[#9A7944]">
-                  Haldi, Mehendi &amp; Sangeet
+                  Car &amp; Bike Delivery Reels
                 </Link>
               </li>
               <li>
                 <Link to="/services" className="transition-colors hover:text-[#9A7944]">
-                  Milestone Birthdays &amp; Family
+                  Interior &amp; Restaurant Shoots
                 </Link>
               </li>
               <li>
                 <Link to="/services" className="transition-colors hover:text-[#9A7944]">
-                  Business &amp; Product Reels
+                  Birthdays &amp; Event Highlights
                 </Link>
               </li>
               <li>
                 <Link to="/booking" className="transition-colors hover:text-[#9A7944]">
-                  Custom Creative Direction
+                  Cinematic Brand Reels
                 </Link>
               </li>
             </ul>
@@ -124,7 +123,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="transition-colors hover:text-[#23201D]"
                 >
-                  WhatsApp Concierge
+                  {BRAND_CONFIG.phones.join(' | ')}
                 </a>
               </li>
               <li className="flex items-start gap-2.5">

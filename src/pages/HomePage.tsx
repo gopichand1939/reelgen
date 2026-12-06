@@ -14,13 +14,13 @@ import { PageSEO } from '../components/PageSEO';
 import { SectionHeading } from '../components/SectionHeading';
 import { VideoPreviewModal } from '../components/VideoPreviewModal';
 import { ServiceDetailModal } from '../components/ServiceDetailModal';
+import { ServiceFolders } from '../components/ServiceFolders';
 import { ImageLightboxModal, type LightboxImage } from '../components/ImageLightboxModal';
 import {
   BRAND_CONFIG,
   HERO_CONTENT,
   PACKAGES,
   PORTFOLIO_ITEMS,
-  SERVICES,
   TESTIMONIALS,
   WHY_CHOOSE_US,
 } from '../data/siteData';
@@ -28,24 +28,24 @@ import type { PortfolioItem, ServiceItem } from '../types';
 
 const EVENT_CATEGORIES_PREVIEW = [
   {
+    name: 'Car & Bike Delivery',
+    subtitle: 'Showroom unveils & same-day reels',
+    image: '/images/car-delivery.jpg',
+  },
+  {
     name: 'Weddings',
-    subtitle: 'Vows, grandeur & timeless emotion',
+    subtitle: 'Full ceremony folder & vows',
     image: '/images/hero-wedding.jpg',
   },
   {
-    name: 'Haldi',
-    subtitle: 'Sunlit marigolds & candid joy',
-    image: '/images/haldi.jpg',
+    name: 'Interior Shoot',
+    subtitle: 'Architectural & villa walkthroughs',
+    image: '/images/interior-shoot.jpg',
   },
   {
-    name: 'Mehendi',
-    subtitle: 'Intricate artistry & afternoon grace',
-    image: '/images/mehendi.jpg',
-  },
-  {
-    name: 'Business Promotions',
-    subtitle: 'Editorial brand & product films',
-    image: '/images/brand-reel.jpg',
+    name: 'Restaurant',
+    subtitle: 'Dish pours, ambience & brand reach',
+    image: '/images/restaurant-reel.jpg',
   },
 ];
 
@@ -54,7 +54,6 @@ export function HomePage() {
   const [selectedService, setSelectedService] = useState<ServiceItem | null>(null);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
-  const featuredServices = SERVICES.filter((s) => s.featured).slice(0, 6);
   const featuredReels = PORTFOLIO_ITEMS.slice(0, 4);
 
   const lightboxImages: LightboxImage[] = featuredReels.map((item) => ({
@@ -71,11 +70,11 @@ export function HomePage() {
       />
 
       {/* 1. HERO SECTION */}
-      <section className="relative flex min-h-[82svh] flex-col justify-between overflow-hidden bg-[#F5EFE6] sm:min-h-[86vh] sm:flex-row sm:items-center">
+      <section className="relative flex min-h-[78svh] flex-col justify-between overflow-hidden bg-[#F5EFE6] sm:min-h-[86vh] sm:flex-row sm:items-center">
         <img
           src={HERO_CONTENT.heroImage}
           alt={HERO_CONTENT.heroImageAlt}
-          className="absolute inset-0 h-full w-full object-cover object-center"
+          className="absolute inset-0 h-full w-full object-cover object-[72%_center] sm:object-center"
         />
         {/* Soft light-green, warm-yellow & ivory gradient blur wash */}
         <div className="pointer-events-none absolute -left-24 top-10 h-80 w-80 rounded-full bg-[#DCE9D5]/40 blur-3xl" />
@@ -100,8 +99,8 @@ export function HomePage() {
             </p>
           </div>
 
-          {/* On mobile: pushed to the bottom with small compact buttons so the banner couple stays unobstructed */}
-          <div className="mt-44 flex flex-wrap items-center gap-2 sm:mt-9 sm:gap-3.5">
+          {/* On mobile: pushed to the bottom with small compact buttons so the banner subject stays unobstructed */}
+          <div className="mt-36 flex flex-wrap items-center gap-2 sm:mt-9 sm:gap-3.5">
             <Link
               to="/portfolio"
               className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#23201D] px-4 py-2 text-[10px] font-medium uppercase tracking-[0.12em] text-[#FAF7F2] transition-all hover:bg-[#3A342F] hover:shadow-md sm:px-7 sm:py-3.5 sm:text-xs sm:tracking-[0.15em]"
@@ -143,21 +142,21 @@ export function HomePage() {
             <SectionHeading
               align="left"
               eyebrow="The Creative Studio"
-              title="Where Cinema Meets Modern Social Storytelling."
-              description={`${BRAND_CONFIG.name} is a dedicated short-form video and event reels production agency. Designed for couples, families, and forward-thinking brands, we craft vertical films that carry the poise of editorial cinema and the immediacy of modern social media.`}
+              title="Instant Reels. Cinematic Memories."
+              description={`${BRAND_CONFIG.quote} We shoot with the latest iPhone and cinema-grade stabilisation—delivering instant, refined reels for weddings, car & bike deliveries, interiors, restaurants, birthdays, and brands.`}
             />
             <div className="mt-8 grid grid-cols-3 gap-3 border-t border-[#DFD3C0] pt-8 sm:gap-5">
               <div>
-                <p className="font-serif text-2xl font-semibold text-[#23201D] sm:text-3xl">9:16</p>
-                <p className="mt-1 text-[11px] text-[#6E5D4F] sm:text-xs">Vertical Cinema Masters</p>
+                <p className="font-serif text-2xl font-semibold text-[#23201D] sm:text-3xl">4K</p>
+                <p className="mt-1 text-[11px] text-[#6E5D4F] sm:text-xs">Latest iPhone Cinema</p>
               </div>
               <div>
-                <p className="font-serif text-2xl font-semibold text-[#23201D] sm:text-3xl">12+</p>
-                <p className="mt-1 text-[11px] text-[#6E5D4F] sm:text-xs">Specialised Reel Formats</p>
+                <p className="font-serif text-2xl font-semibold text-[#23201D] sm:text-3xl">7</p>
+                <p className="mt-1 text-[11px] text-[#6E5D4F] sm:text-xs">Dedicated Reel Folders</p>
               </div>
               <div>
-                <p className="font-serif text-2xl font-semibold text-[#23201D] sm:text-3xl">48h</p>
-                <p className="mt-1 text-[11px] text-[#6E5D4F] sm:text-xs">Priority Sneak-Peek Option</p>
+                <p className="font-serif text-2xl font-semibold text-[#23201D] sm:text-3xl">24h</p>
+                <p className="mt-1 text-[11px] text-[#6E5D4F] sm:text-xs">Instant Delivery Option</p>
               </div>
             </div>
             <div className="mt-8 flex items-center gap-5">
@@ -182,64 +181,27 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 3. OUR CREATIVE SERVICES */}
+      {/* 3. OUR CREATIVE SERVICES (Folder-based Categories) */}
       <section className="border-y border-[#DFD3C0]/70 bg-gradient-to-br from-[#EEF3E8]/75 via-[#FAF7F2]/85 to-[#F9F0D8]/75 py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <SectionHeading
               align="left"
-              eyebrow="Our Creative Services"
-              title="Curated Reel Production for Every Milestone."
-              description="From multi-day destination weddings to refined brand campaigns, each production is tailored to the mood and rhythm of your story."
+              eyebrow="Our Creative Folders"
+              title="Tap Any Folder to Explore Events."
+              description="From Wedding ceremonies (inside the Wedding & Marriage folder) to Car & Bike Deliveries, Interior Shoots, Restaurants, and Birthdays—every category is organised cleanly."
             />
             <Link
               to="/services"
               className="inline-flex shrink-0 items-center gap-2 rounded-full border border-[#DFD3C0] bg-[#FAF7F2] px-6 py-3 text-xs font-medium uppercase tracking-[0.14em] text-[#23201D] transition-colors hover:border-[#B6935A]"
             >
-              View All 12 Services
+              View Services Page
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
 
-          <div className="mt-12 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
-            {featuredServices.map((service) => (
-              <article
-                key={service.id}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-[#DFD3C0]/80 bg-[#FAF7F2] transition-all duration-300 hover:-translate-y-1 hover:border-[#B6935A]/60 hover:shadow-[0_18px_40px_-20px_rgba(35,32,29,0.16)]"
-              >
-                <div className="relative h-60 overflow-hidden bg-[#EAE0D0]">
-                  <img
-                    src={service.image}
-                    alt={service.title}
-                    loading="lazy"
-                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
-                  <span className="absolute left-4 top-4 rounded-full bg-[#FAF7F2]/90 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#9A7944] backdrop-blur-sm">
-                    {service.category}
-                  </span>
-                </div>
-                <div className="flex flex-1 flex-col justify-between p-6">
-                  <div>
-                    <h3 className="font-serif text-2xl font-semibold text-[#23201D]">
-                      {service.title}
-                    </h3>
-                    <p className="mt-2.5 text-sm leading-relaxed text-[#4A443E]">
-                      {service.shortDescription}
-                    </p>
-                  </div>
-                  <div className="mt-6 pt-4 border-t border-[#EAE0D0]">
-                    <button
-                      type="button"
-                      onClick={() => setSelectedService(service)}
-                      className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#23201D] transition-colors hover:text-[#9A7944]"
-                    >
-                      View Details
-                      <ArrowUpRight className="h-3.5 w-3.5" />
-                    </button>
-                  </div>
-                </div>
-              </article>
-            ))}
+          <div className="mt-12">
+            <ServiceFolders />
           </div>
         </div>
       </section>
