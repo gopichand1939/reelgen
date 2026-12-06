@@ -95,19 +95,19 @@ export function BookingForm({ initialEventType = '', initialPackage = '' }: Book
 
   if (submitted) {
     return (
-      <div className="rounded-2xl border border-[#B6935A]/50 bg-[#F5EFE6] p-8 text-center sm:p-10">
-        <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#FAF7F2] text-[#9A7944] shadow-sm">
+      <div className="rounded-2xl border border-[#8B5CF6]/50 bg-[#F5F2FF] p-8 text-center sm:p-10">
+        <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#FAFAFC] text-[#6D28D9] shadow-sm">
           <CheckCircle2 className="h-7 w-7" />
         </div>
-        <h3 className="mt-5 font-serif text-3xl font-semibold text-[#23201D]">
+        <h3 className="mt-5 font-serif text-3xl font-semibold text-[#181520]">
           Enquiry Prepared for {form.name}
         </h3>
-        <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-[#4A443E]">
+        <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-[#4B4658]">
           Thank you for sharing your celebration details for{' '}
-          <span className="font-medium text-[#23201D]">{form.eventType}</span> in{' '}
-          <span className="font-medium text-[#23201D]">{form.eventLocation}</span>.
+          <span className="font-medium text-[#181520]">{form.eventType}</span> in{' '}
+          <span className="font-medium text-[#181520]">{form.eventLocation}</span>.
         </p>
-        <div className="mx-auto mt-4 max-w-lg rounded-xl border border-[#DFD3C0] bg-[#FAF7F2] px-4 py-3 text-xs leading-relaxed text-[#6E5D4F]">
+        <div className="mx-auto mt-4 max-w-lg rounded-xl border border-[#DDD5F3] bg-[#FAFAFC] px-4 py-3 text-xs leading-relaxed text-[#6E6880]">
           Note: Automated email/CRM submission is not connected in this static preview. To
           deliver your enquiry directly to our creative team right now, please send it via
           WhatsApp below.
@@ -118,7 +118,7 @@ export function BookingForm({ initialEventType = '', initialPackage = '' }: Book
             href={buildWhatsAppLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#23201D] px-7 py-3.5 text-xs font-medium uppercase tracking-[0.14em] text-[#FAF7F2] transition-colors hover:bg-[#3A342F] sm:w-auto"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#181520] px-7 py-3.5 text-xs font-medium uppercase tracking-[0.14em] text-[#FAFAFC] transition-colors hover:bg-[#2D2442] sm:w-auto"
           >
             <MessageCircle className="h-4 w-4" />
             Send Enquiry via WhatsApp
@@ -126,7 +126,7 @@ export function BookingForm({ initialEventType = '', initialPackage = '' }: Book
           <button
             type="button"
             onClick={() => setSubmitted(false)}
-            className="inline-flex w-full items-center justify-center rounded-full border border-[#DFD3C0] bg-[#FAF7F2] px-6 py-3.5 text-xs font-medium uppercase tracking-[0.14em] text-[#23201D] transition-colors hover:border-[#B6935A] sm:w-auto"
+            className="inline-flex w-full items-center justify-center rounded-full border border-[#DDD5F3] bg-[#FAFAFC] px-6 py-3.5 text-xs font-medium uppercase tracking-[0.14em] text-[#181520] transition-colors hover:border-[#8B5CF6] sm:w-auto"
           >
             Edit Details
           </button>
@@ -136,13 +136,13 @@ export function BookingForm({ initialEventType = '', initialPackage = '' }: Book
   }
 
   const inputBase =
-    'mt-1.5 w-full rounded-xl border border-[#DFD3C0] bg-[#FAF7F2] px-4 py-3 text-sm text-[#23201D] placeholder-[#8E7F72] transition-colors focus:border-[#B6935A] focus:outline-none focus:ring-2 focus:ring-[#B6935A]/20';
+    'mt-1.5 w-full rounded-xl border border-[#DDD5F3] bg-[#FAFAFC] px-4 py-3 text-sm text-[#181520] placeholder-[#8D879E] transition-colors focus:border-[#8B5CF6] focus:outline-none focus:ring-2 focus:ring-[#8B5CF6]/20';
 
   return (
     <form onSubmit={handleSubmit} noValidate className="space-y-5">
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
-          <label htmlFor="booking-name" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4A443E]">
+          <label htmlFor="booking-name" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4B4658]">
             Customer Name *
           </label>
           <input
@@ -162,7 +162,7 @@ export function BookingForm({ initialEventType = '', initialPackage = '' }: Book
         </div>
 
         <div>
-          <label htmlFor="booking-mobile" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4A443E]">
+          <label htmlFor="booking-mobile" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4B4658]">
             Mobile Number *
           </label>
           <input
@@ -184,7 +184,7 @@ export function BookingForm({ initialEventType = '', initialPackage = '' }: Book
 
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
-          <label htmlFor="booking-email" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4A443E]">
+          <label htmlFor="booking-email" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4B4658]">
             Email Address *
           </label>
           <input
@@ -204,7 +204,7 @@ export function BookingForm({ initialEventType = '', initialPackage = '' }: Book
         </div>
 
         <div>
-          <label htmlFor="booking-event-type" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4A443E]">
+          <label htmlFor="booking-event-type" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4B4658]">
             Event Type *
           </label>
           <select
@@ -224,7 +224,7 @@ export function BookingForm({ initialEventType = '', initialPackage = '' }: Book
 
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
-          <label htmlFor="booking-date" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4A443E]">
+          <label htmlFor="booking-date" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4B4658]">
             Event Date *
           </label>
           <input
@@ -243,7 +243,7 @@ export function BookingForm({ initialEventType = '', initialPackage = '' }: Book
         </div>
 
         <div>
-          <label htmlFor="booking-location" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4A443E]">
+          <label htmlFor="booking-location" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4B4658]">
             Event Location *
           </label>
           <input
@@ -264,7 +264,7 @@ export function BookingForm({ initialEventType = '', initialPackage = '' }: Book
       </div>
 
       <div>
-        <label htmlFor="booking-package" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4A443E]">
+        <label htmlFor="booking-package" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4B4658]">
           Preferred Package
         </label>
         <select
@@ -282,7 +282,7 @@ export function BookingForm({ initialEventType = '', initialPackage = '' }: Book
       </div>
 
       <div>
-        <label htmlFor="booking-notes" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4A443E]">
+        <label htmlFor="booking-notes" className="block text-xs font-semibold uppercase tracking-[0.12em] text-[#4B4658]">
           Additional Requirements
         </label>
         <textarea
@@ -298,7 +298,7 @@ export function BookingForm({ initialEventType = '', initialPackage = '' }: Book
       <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:items-center">
         <button
           type="submit"
-          className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-[#23201D] px-7 py-3.5 text-xs font-medium uppercase tracking-[0.15em] text-[#FAF7F2] transition-all hover:bg-[#3A342F]"
+          className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-[#181520] px-7 py-3.5 text-xs font-medium uppercase tracking-[0.15em] text-[#FAFAFC] transition-all hover:bg-[#2D2442]"
         >
           <Send className="h-3.5 w-3.5" />
           Submit Enquiry
@@ -307,9 +307,9 @@ export function BookingForm({ initialEventType = '', initialPackage = '' }: Book
           href={buildWhatsAppLink()}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center gap-2 rounded-full border border-[#DFD3C0] bg-[#FAF7F2] px-6 py-3.5 text-xs font-medium uppercase tracking-[0.14em] text-[#23201D] transition-colors hover:border-[#B6935A] hover:bg-[#EAE0D0]/50"
+          className="inline-flex items-center justify-center gap-2 rounded-full border border-[#DDD5F3] bg-[#FAFAFC] px-6 py-3.5 text-xs font-medium uppercase tracking-[0.14em] text-[#181520] transition-colors hover:border-[#8B5CF6] hover:bg-[#EBE5FA]/50"
         >
-          <MessageCircle className="h-4 w-4 text-[#9A7944]" />
+          <MessageCircle className="h-4 w-4 text-[#6D28D9]" />
           WhatsApp Direct
         </a>
       </div>

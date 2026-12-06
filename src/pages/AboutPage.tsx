@@ -40,7 +40,7 @@ export function AboutPage() {
       />
 
       {/* Editorial Header */}
-      <section className="border-b border-[#DFD3C0]/70 bg-[#F5EFE6]/70 py-16 lg:py-24">
+      <section className="border-b border-[#DDD5F3]/70 bg-[#F5F2FF]/70 py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <SectionHeading
             eyebrow="About The Studio"
@@ -54,18 +54,18 @@ export function AboutPage() {
       <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-24">
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-6">
-            <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#9A7944]">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#6D28D9]">
               Who We Are
             </span>
-            <h2 className="mt-3 font-serif text-3xl font-semibold leading-tight text-[#23201D] sm:text-4xl">
+            <h2 className="mt-3 font-serif text-3xl font-semibold leading-tight text-[#181520] sm:text-4xl">
               An Agency Built for the Art of Short-Form Cinema.
             </h2>
-            <p className="mt-5 text-sm leading-relaxed text-[#4A443E] sm:text-base">
+            <p className="mt-5 text-sm leading-relaxed text-[#4B4658] sm:text-base">
               Modern celebrations deserve more than rushed smartphone clips or generic montage
               templates. We founded {BRAND_CONFIG.name} to bridge the gap between high-fashion
               editorial filmmaking and the fast-moving world of Instagram Reels.
             </p>
-            <p className="mt-4 text-sm leading-relaxed text-[#4A443E] sm:text-base">
+            <p className="mt-4 text-sm leading-relaxed text-[#4B4658] sm:text-base">
               Whether we are filming a three-day destination wedding in Udaipur, an intimate
               garden birthday, or a luxury product launch, our team approaches every project with
               restraint, warmth, and an unwavering eye for composition.
@@ -74,14 +74,14 @@ export function AboutPage() {
             <div className="mt-8 flex flex-wrap gap-4">
               <Link
                 to="/portfolio"
-                className="inline-flex items-center gap-2 rounded-full bg-[#23201D] px-7 py-3.5 text-xs font-medium uppercase tracking-[0.15em] text-[#FAF7F2] transition-colors hover:bg-[#3A342F]"
+                className="inline-flex items-center gap-2 rounded-full bg-[#181520] px-7 py-3.5 text-xs font-medium uppercase tracking-[0.15em] text-[#FAFAFC] transition-colors hover:bg-[#2D2442]"
               >
                 Explore Our Work
                 <ArrowUpRight className="h-4 w-4" />
               </Link>
               <Link
                 to="/booking"
-                className="inline-flex items-center gap-2 rounded-full border border-[#DFD3C0] bg-[#F5EFE6] px-7 py-3.5 text-xs font-medium uppercase tracking-[0.15em] text-[#23201D] transition-colors hover:border-[#B6935A]"
+                className="inline-flex items-center gap-2 rounded-full border border-[#DDD5F3] bg-[#F5F2FF] px-7 py-3.5 text-xs font-medium uppercase tracking-[0.15em] text-[#181520] transition-colors hover:border-[#8B5CF6]"
               >
                 Book a Consultation
               </Link>
@@ -89,7 +89,7 @@ export function AboutPage() {
           </div>
 
           <div className="grid grid-cols-12 gap-4 lg:col-span-6">
-            <div className="col-span-7 overflow-hidden rounded-2xl border border-[#DFD3C0] bg-[#EAE0D0]">
+            <div className="col-span-7 overflow-hidden rounded-2xl border border-[#DDD5F3] bg-[#EBE5FA]">
               <img
                 src="/images/prewedding.jpg"
                 alt="Editorial couple portrait in warm sunlight"
@@ -98,7 +98,7 @@ export function AboutPage() {
               />
             </div>
             <div className="col-span-5 flex flex-col gap-4">
-              <div className="overflow-hidden rounded-2xl border border-[#DFD3C0] bg-[#EAE0D0]">
+              <div className="overflow-hidden rounded-2xl border border-[#DDD5F3] bg-[#EBE5FA]">
                 <img
                   src="/images/mehendi.jpg"
                   alt="Intricate mehendi detail in natural light"
@@ -106,11 +106,11 @@ export function AboutPage() {
                   className="aspect-square w-full object-cover"
                 />
               </div>
-              <div className="flex flex-1 flex-col justify-center rounded-2xl border border-[#DFD3C0] bg-[#F5EFE6] p-5">
-                <p className="font-serif text-xl italic leading-snug text-[#23201D]">
+              <div className="flex flex-1 flex-col justify-center rounded-2xl border border-[#DDD5F3] bg-[#F5F2FF] p-5">
+                <p className="font-serif text-xl italic leading-snug text-[#181520]">
                   &ldquo;Light, emotion, and rhythm—nothing forced, everything felt.&rdquo;
                 </p>
-                <span className="mt-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#9A7944]">
+                <span className="mt-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#6D28D9]">
                   Studio Ethos
                 </span>
               </div>
@@ -120,7 +120,7 @@ export function AboutPage() {
       </section>
 
       {/* Four Pillars */}
-      <section className="border-y border-[#DFD3C0]/70 bg-[#F5EFE6]/70 py-16 lg:py-24">
+      <section className="border-y border-[#DDD5F3]/70 bg-[#F5F2FF]/70 py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <SectionHeading
             eyebrow="Our Craft"
@@ -133,15 +133,15 @@ export function AboutPage() {
               return (
                 <div
                   key={pillar.title}
-                  className="rounded-2xl border border-[#DFD3C0] bg-[#FAF7F2] p-8 transition-colors hover:border-[#B6935A]"
+                  className="rounded-2xl border border-[#DDD5F3] bg-[#FAFAFC] p-8 transition-colors hover:border-[#8B5CF6]"
                 >
-                  <div className="flex h-11 w-11 items-center justify-center rounded-full border border-[#DFD3C0] bg-[#F5EFE6] text-[#9A7944]">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-full border border-[#DDD5F3] bg-[#F5F2FF] text-[#6D28D9]">
                     <Icon className="h-5 w-5" />
                   </div>
-                  <h3 className="mt-5 font-serif text-2xl font-semibold text-[#23201D]">
+                  <h3 className="mt-5 font-serif text-2xl font-semibold text-[#181520]">
                     {pillar.title}
                   </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-[#4A443E]">
+                  <p className="mt-3 text-sm leading-relaxed text-[#4B4658]">
                     {pillar.description}
                   </p>
                 </div>
@@ -153,7 +153,7 @@ export function AboutPage() {
 
       {/* Behind the Scenes Feature */}
       <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-24">
-        <div className="overflow-hidden rounded-3xl border border-[#DFD3C0] bg-[#F5EFE6]">
+        <div className="overflow-hidden rounded-3xl border border-[#DDD5F3] bg-[#F5F2FF]">
           <div className="grid items-center lg:grid-cols-12">
             <div className="lg:col-span-7">
               <img
@@ -164,19 +164,19 @@ export function AboutPage() {
               />
             </div>
             <div className="p-8 sm:p-12 lg:col-span-5">
-              <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9A7944]">
+              <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#6D28D9]">
                 Ready When You Are
               </span>
-              <h3 className="mt-3 font-serif text-3xl font-semibold text-[#23201D]">
+              <h3 className="mt-3 font-serif text-3xl font-semibold text-[#181520]">
                 Let&apos;s Tell Your Story Next.
               </h3>
-              <p className="mt-3 text-sm leading-relaxed text-[#4A443E]">
+              <p className="mt-3 text-sm leading-relaxed text-[#4B4658]">
                 Share your celebration dates or brand brief with our team. We&apos;ll respond
                 with availability and a tailored creative plan.
               </p>
               <Link
                 to="/booking"
-                className="mt-7 inline-flex items-center gap-2 rounded-full bg-[#23201D] px-7 py-3.5 text-xs font-medium uppercase tracking-[0.15em] text-[#FAF7F2] transition-colors hover:bg-[#3A342F]"
+                className="mt-7 inline-flex items-center gap-2 rounded-full bg-[#181520] px-7 py-3.5 text-xs font-medium uppercase tracking-[0.15em] text-[#FAFAFC] transition-colors hover:bg-[#2D2442]"
               >
                 Book Your Event
                 <ArrowUpRight className="h-4 w-4" />

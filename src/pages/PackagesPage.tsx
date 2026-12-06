@@ -15,7 +15,7 @@ export function PackagesPage() {
         description="Standard, Medium (Recommended), and Premium packages exclusively for Marriage & Wedding reel coverage, plus direct WhatsApp quotes for other shoots."
       />
 
-      <section className="border-b border-[#DFD3C0]/70 bg-[#F5EFE6]/70 py-16 lg:py-24">
+      <section className="border-b border-[#DDD5F3]/70 bg-[#F5F2FF]/70 py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <SectionHeading
             eyebrow="Marriage &amp; Wedding Packages Only"
@@ -35,46 +35,46 @@ export function PackagesPage() {
                 onClick={() => setSelectedTier(pkg.id)}
                 className={`relative flex cursor-pointer flex-col justify-between rounded-2xl border p-8 transition-all duration-300 sm:p-9 ${
                   pkg.recommended
-                    ? 'border-[#B6935A] bg-[#FAF7F2] shadow-[0_24px_60px_-24px_rgba(154,121,68,0.3)]'
+                    ? 'border-[#8B5CF6] bg-[#FAFAFC] shadow-[0_24px_60px_-24px_rgba(154,121,68,0.3)]'
                     : isSelected
-                    ? 'border-[#9A7944] bg-[#FAF7F2] shadow-md'
-                    : 'border-[#DFD3C0] bg-[#FAF7F2] hover:border-[#B6935A]/70'
+                    ? 'border-[#6D28D9] bg-[#FAFAFC] shadow-md'
+                    : 'border-[#DDD5F3] bg-[#FAFAFC] hover:border-[#8B5CF6]/70'
                 }`}
               >
                 {pkg.recommended && (
-                  <span className="absolute -top-3.5 left-8 inline-flex items-center gap-1.5 rounded-full border border-[#B6935A]/60 bg-[#EAE0D0] px-4 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#23201D]">
-                    <Sparkles className="h-3 w-3 text-[#9A7944]" />
+                  <span className="absolute -top-3.5 left-8 inline-flex items-center gap-1.5 rounded-full border border-[#8B5CF6]/60 bg-[#EBE5FA] px-4 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#181520]">
+                    <Sparkles className="h-3 w-3 text-[#6D28D9]" />
                     Recommended
                   </span>
                 )}
 
                 <div>
-                  <h2 className="font-serif text-3xl font-semibold text-[#23201D]">
+                  <h2 className="font-serif text-3xl font-semibold text-[#181520]">
                     {pkg.name}
                   </h2>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#4A443E]">
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#4B4658]">
                     {pkg.tagline}
                   </p>
 
-                  <div className="my-7 border-y border-[#EAE0D0] py-5">
-                    <span className="block text-[10px] font-semibold uppercase tracking-[0.18em] text-[#6E5D4F]">
+                  <div className="my-7 border-y border-[#EBE5FA] py-5">
+                    <span className="block text-[10px] font-semibold uppercase tracking-[0.18em] text-[#6E6880]">
                       Investment
                     </span>
-                    <p className="mt-1 font-serif text-3xl font-semibold text-[#9A7944]">
+                    <p className="mt-1 font-serif text-3xl font-semibold text-[#6D28D9]">
                       {pkg.pricePlaceholder}
                     </p>
                   </div>
 
-                  <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-[#6E5D4F]">
+                  <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-[#6E6880]">
                     Package Inclusions
                   </h3>
                   <ul className="mt-4 space-y-3.5">
                     {pkg.features.map((feature) => (
                       <li
                         key={feature}
-                        className="flex items-start gap-3 text-sm text-[#23201D]"
+                        className="flex items-start gap-3 text-sm text-[#181520]"
                       >
-                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#9A7944]" />
+                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#6D28D9]" />
                         <span>{feature}</span>
                       </li>
                     ))}
@@ -88,8 +88,8 @@ export function PackagesPage() {
                   onClick={(e) => e.stopPropagation()}
                   className={`mt-9 inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 text-xs font-medium uppercase tracking-[0.15em] transition-colors ${
                     pkg.recommended
-                      ? 'bg-[#23201D] text-[#FAF7F2] hover:bg-[#3A342F]'
-                      : 'border border-[#DFD3C0] bg-[#F5EFE6] text-[#23201D] hover:border-[#B6935A] hover:bg-[#EAE0D0]'
+                      ? 'bg-[#181520] text-[#FAFAFC] hover:bg-[#2D2442]'
+                      : 'border border-[#DDD5F3] bg-[#F5F2FF] text-[#181520] hover:border-[#8B5CF6] hover:bg-[#EBE5FA]'
                   }`}
                 >
                   Enquire Now
@@ -101,17 +101,17 @@ export function PackagesPage() {
         </div>
 
         {/* Other Categories & Customised Quote Section */}
-        <div className="mt-16 rounded-3xl border border-[#DFD3C0] bg-[#F5EFE6] p-8 sm:p-12 lg:p-14">
+        <div className="mt-16 rounded-3xl border border-[#DDD5F3] bg-[#F5F2FF] p-8 sm:p-12 lg:p-14">
           <div className="grid items-center gap-8 lg:grid-cols-12">
             <div className="lg:col-span-8">
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#DFD3C0] bg-[#FAF7F2] px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#9A7944]">
+              <div className="inline-flex items-center gap-2 rounded-full border border-[#DDD5F3] bg-[#FAFAFC] px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#6D28D9]">
                 <SlidersHorizontal className="h-3.5 w-3.5" />
                 Car Delivery · Interiors · Restaurants · Birthdays
               </div>
-              <h2 className="mt-4 font-serif text-3xl font-semibold text-[#23201D] sm:text-4xl">
+              <h2 className="mt-4 font-serif text-3xl font-semibold text-[#181520] sm:text-4xl">
                 Booking Non-Marriage Reels or a Custom Wedding?
               </h2>
-              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#4A443E] sm:text-base">
+              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#4B4658] sm:text-base">
                 Standard, Medium, and Premium tiers are reserved for Marriage coverage. For Car
                 &amp; Bike Deliveries, Interior Shoots, Restaurant Reels, Birthdays, or custom
                 multi-day wedding plans, message us directly on WhatsApp ({BRAND_CONFIG.whatsappDisplay}).
@@ -124,14 +124,14 @@ export function PackagesPage() {
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#23201D] px-7 py-4 text-xs font-medium uppercase tracking-[0.15em] text-[#FAF7F2] transition-colors hover:bg-[#3A342F] lg:w-auto"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#181520] px-7 py-4 text-xs font-medium uppercase tracking-[0.15em] text-[#FAFAFC] transition-colors hover:bg-[#2D2442] lg:w-auto"
               >
                 WhatsApp for Quote
                 <ArrowUpRight className="h-4 w-4" />
               </a>
               <Link
                 to="/booking?package=Customised%20Package"
-                className="text-xs font-medium text-[#6E5D4F] underline decoration-[#B6935A] underline-offset-4 hover:text-[#23201D]"
+                className="text-xs font-medium text-[#6E6880] underline decoration-[#8B5CF6] underline-offset-4 hover:text-[#181520]"
               >
                 Or submit the booking form
               </Link>

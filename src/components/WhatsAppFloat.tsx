@@ -12,7 +12,7 @@ export function WhatsAppFloat() {
       rel="noopener noreferrer"
       aria-label="Contact directly on WhatsApp (+91 80962 11801)"
       title="Chat on WhatsApp: +91 80962 11801"
-      className="group fixed bottom-5 right-5 z-30 flex items-center gap-2.5 rounded-full border border-[#25D366]/40 bg-[#1F2421] px-4 py-3 text-[#FAF7F2] shadow-xl transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#128C7E] sm:bottom-7 sm:right-7"
+      className="group fixed bottom-5 right-5 z-30 flex items-center gap-2.5 rounded-full border border-[#25D366]/40 bg-[#1F2421] px-4 py-3 text-[#FAFAFC] shadow-xl transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#128C7E] sm:bottom-7 sm:right-7"
     >
       {/* Official WhatsApp Glyph */}
       <svg

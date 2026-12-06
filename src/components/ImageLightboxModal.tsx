@@ -45,26 +45,26 @@ export function ImageLightboxModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#23201D]/80 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[#181520]/80 p-4 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-label="Image gallery lightbox"
       onClick={onClose}
     >
       <div
-        className="relative flex max-h-[90vh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border border-[#DFD3C0]/40 bg-[#FAF7F2] shadow-2xl"
+        className="relative flex max-h-[90vh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border border-[#DDD5F3]/40 bg-[#FAFAFC] shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <button
           type="button"
           onClick={onClose}
           aria-label="Close lightbox"
-          className="absolute right-4 top-4 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-[#FAF7F2]/90 text-[#23201D] shadow transition-colors hover:bg-[#EAE0D0]"
+          className="absolute right-4 top-4 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-[#FAFAFC]/90 text-[#181520] shadow transition-colors hover:bg-[#EBE5FA]"
         >
           <X className="h-4 w-4" />
         </button>
 
-        <div className="relative flex max-h-[75vh] items-center justify-center bg-[#EAE0D0]/40">
+        <div className="relative flex max-h-[75vh] items-center justify-center bg-[#EBE5FA]/40">
           <img
             src={current.src}
             alt={current.title}
@@ -76,7 +76,7 @@ export function ImageLightboxModal({
                 type="button"
                 onClick={() => onChangeIndex((currentIndex - 1 + images.length) % images.length)}
                 aria-label="Previous image"
-                className="absolute left-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-[#FAF7F2]/90 text-[#23201D] shadow transition-colors hover:bg-[#FAF7F2]"
+                className="absolute left-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-[#FAFAFC]/90 text-[#181520] shadow transition-colors hover:bg-[#FAFAFC]"
               >
                 <ChevronLeft className="h-5 w-5" />
               </button>
@@ -84,7 +84,7 @@ export function ImageLightboxModal({
                 type="button"
                 onClick={() => onChangeIndex((currentIndex + 1) % images.length)}
                 aria-label="Next image"
-                className="absolute right-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-[#FAF7F2]/90 text-[#23201D] shadow transition-colors hover:bg-[#FAF7F2]"
+                className="absolute right-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-[#FAFAFC]/90 text-[#181520] shadow transition-colors hover:bg-[#FAFAFC]"
               >
                 <ChevronRight className="h-5 w-5" />
               </button>
@@ -92,12 +92,12 @@ export function ImageLightboxModal({
           )}
         </div>
 
-        <div className="flex items-center justify-between border-t border-[#EAE0D0] bg-[#FAF7F2] px-6 py-4">
+        <div className="flex items-center justify-between border-t border-[#EBE5FA] bg-[#FAFAFC] px-6 py-4">
           <div>
-            <h3 className="font-serif text-lg font-semibold text-[#23201D]">{current.title}</h3>
-            {current.caption && <p className="text-xs text-[#6E5D4F]">{current.caption}</p>}
+            <h3 className="font-serif text-lg font-semibold text-[#181520]">{current.title}</h3>
+            {current.caption && <p className="text-xs text-[#6E6880]">{current.caption}</p>}
           </div>
-          <span className="text-xs font-medium text-[#6E5D4F]">
+          <span className="text-xs font-medium text-[#6E6880]">
             {currentIndex + 1} / {images.length}
           </span>
         </div>
